@@ -234,3 +234,5 @@ footer small{display:block;margin-top:56px;color:rgba(255,255,255,.55);font-size
 .w-done p{color:var(--mute);font-size:17px}
 .w-links{display:grid;margin-top:18px;border-top:1px solid var(--line)}
 .w-links a{padding:14px 2px;border-bottom:1px solid var(--line);text-decoration:none;font-family:Fraunces,serif;font-size:20px;letter-spacing:-.03em}
+[hidden]{display:none!important}
+.w-nav .btn{width:auto;margin-top:0}

@@ -78,14 +78,17 @@
 <body>
 <div class="wrap">
 
-<header class="bar">
+<header class="bar sticky">
   <a class="brand" href="#topo" aria-label="Criativa Mídia e Tráfego, início">Criativa Mídia e Tráfego</a>
   <nav class="pill" aria-label="Seções da página">
     <a href="#materiais">Materiais</a>
     <a href="#aviso">Aviso semanal</a>
     <a href="#perguntas">Perguntas</a>
   </nav>
-  <a class="btn ghost" href="#aviso" style="min-height:40px;padding:0 16px;font-size:14px">Receber aviso</a>
+  <div class="cta-top">
+    <a class="btn ghost hide-sm" href="#aviso">Receber aviso</a>
+    <a class="btn" href="#diagnostico">Diagnóstico gratuito</a>
+  </div>
 </header>
 
 <main id="topo">
@@ -143,6 +146,85 @@
         <h2>Jecika Oliveira</h2>
         <p class="role">Fundadora da Criativa Mídia e Tráfego</p>
         <p class="quote">Há 4 anos trabalho com clínicas e profissionais de estética e harmonização facial. Monto o caminho entre quem te vê e quem senta na sua cadeira: <em>perfil, primeira resposta e retorno.</em></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="diagnostico" aria-labelledby="t-diag">
+    <div class="diag rv">
+      <div class="diag-intro">
+        <span class="badge"><i aria-hidden="true"></i>Diagnóstico gratuito</span>
+        <h2 id="t-diag">Quer um diagnóstico <em>da sua clínica?</em></h2>
+        <p class="sub">Eu olho seu perfil, a primeira resposta no WhatsApp e como você aparece no Google e nas IAs. Você sai sabendo o que trava a sua agenda e por onde começar.</p>
+        <p class="hint">São 4 etapas curtas. Leva uns 2 minutos.</p>
+      </div>
+
+      <form class="wizard" id="wizard" novalidate>
+        <div class="w-head">
+          <span id="w-count">Etapa 1 de 4</span>
+          <div class="track"><div class="fill" id="w-fill"></div></div>
+        </div>
+
+        <fieldset class="step on" data-step="1">
+          <legend>Para eu te chamar</legend>
+          <label>Nome<input name="nome" autocomplete="name" placeholder="Como você se chama" data-req></label>
+          <label>WhatsApp<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(86) 90000-0000" data-req="whats"></label>
+          <label>Instagram<input name="instagram" autocomplete="off" placeholder="@suaclinica" data-req></label>
+        </fieldset>
+
+        <fieldset class="step" data-step="2">
+          <legend>Sobre o seu atendimento</legend>
+          <div class="q" data-req="radio" data-name="onde"><p>Onde você atende?</p>
+            <div class="chips"><label class="chip"><input type="radio" name="onde" value="Clínica própria"><span>Clínica própria</span></label><label class="chip"><input type="radio" name="onde" value="Consultório"><span>Consultório</span></label><label class="chip"><input type="radio" name="onde" value="Sala alugada"><span>Sala alugada</span></label></div></div>
+          <label>Procedimentos principais<input name="procedimentos" placeholder="Ex.: toxina, preenchimento, bioestimulador" data-req></label>
+          <div class="q" data-req="radio" data-name="tempo"><p>Há quanto tempo você atende?</p>
+            <div class="chips"><label class="chip"><input type="radio" name="tempo" value="Menos de 1 ano"><span>Menos de 1 ano</span></label><label class="chip"><input type="radio" name="tempo" value="1 a 3 anos"><span>1 a 3 anos</span></label><label class="chip"><input type="radio" name="tempo" value="3 a 5 anos"><span>3 a 5 anos</span></label><label class="chip"><input type="radio" name="tempo" value="Mais de 5 anos"><span>Mais de 5 anos</span></label></div></div>
+        </fieldset>
+
+        <fieldset class="step" data-step="3">
+          <legend>O seu momento</legend>
+          <div class="q" data-req="radio" data-name="dor"><p>Qual é a maior dor hoje?</p>
+            <div class="chips"><label class="chip"><input type="radio" name="dor" value="Agenda instável"><span>Agenda instável</span></label><label class="chip"><input type="radio" name="dor" value="Paciente que pede desconto"><span>Paciente que pede desconto</span></label><label class="chip"><input type="radio" name="dor" value="Não apareço no Google nem nas IAs"><span>Não apareço no Google nem nas IAs</span></label><label class="chip"><input type="radio" name="dor" value="Outra"><span>Outra</span></label></div>
+            <input name="dor_outra" class="other" placeholder="Conte em poucas palavras" hidden></div>
+          <div class="q" data-req="radio" data-name="agenda"><p>Quanto da agenda fica livre por mês?</p>
+            <div class="chips"><label class="chip"><input type="radio" name="agenda" value="Quase nada"><span>Quase nada</span></label><label class="chip"><input type="radio" name="agenda" value="Até um quarto"><span>Até um quarto</span></label><label class="chip"><input type="radio" name="agenda" value="Cerca da metade"><span>Cerca da metade</span></label><label class="chip"><input type="radio" name="agenda" value="Mais da metade"><span>Mais da metade</span></label></div></div>
+          <div class="q" data-req="radio" data-name="ticket"><p>Ticket médio</p>
+            <div class="chips"><label class="chip"><input type="radio" name="ticket" value="Até R$ 300"><span>Até R$ 300</span></label><label class="chip"><input type="radio" name="ticket" value="R$ 300 a R$ 800"><span>R$ 300 a R$ 800</span></label><label class="chip"><input type="radio" name="ticket" value="R$ 800 a R$ 1.500"><span>R$ 800 a R$ 1.500</span></label><label class="chip"><input type="radio" name="ticket" value="Acima de R$ 1.500"><span>Acima de R$ 1.500</span></label></div></div>
+          <div class="q" data-req="radio" data-name="responde"><p>Quem responde o WhatsApp?</p>
+            <div class="chips"><label class="chip"><input type="radio" name="responde" value="Eu"><span>Eu</span></label><label class="chip"><input type="radio" name="responde" value="Recepção ou secretária"><span>Recepção ou secretária</span></label><label class="chip"><input type="radio" name="responde" value="Não tem ninguém fixo"><span>Não tem ninguém fixo</span></label></div></div>
+          <div class="q" data-req="radio" data-name="anuncio"><p>Você já investe em anúncio?</p>
+            <div class="chips"><label class="chip"><input type="radio" name="anuncio" value="Sim, com gestor"><span>Sim, com gestor</span></label><label class="chip"><input type="radio" name="anuncio" value="Sim, por conta própria"><span>Sim, por conta própria</span></label><label class="chip"><input type="radio" name="anuncio" value="Não"><span>Não</span></label></div></div>
+        </fieldset>
+
+        <fieldset class="step" data-step="4">
+          <legend>Para começar</legend>
+          <div class="q" data-req="radio" data-name="investimento"><p>Quanto você pode investir por mês em marketing?</p>
+            <div class="chips"><label class="chip"><input type="radio" name="investimento" value="Até R$ 999"><span>Até R$ 999</span></label><label class="chip"><input type="radio" name="investimento" value="R$ 1.000 a R$ 2.000"><span>R$ 1.000 a R$ 2.000</span></label><label class="chip"><input type="radio" name="investimento" value="R$ 2.000 a R$ 5.000"><span>R$ 2.000 a R$ 5.000</span></label><label class="chip"><input type="radio" name="investimento" value="Acima de R$ 5.000"><span>Acima de R$ 5.000</span></label></div></div>
+          <div class="q" data-req="radio" data-name="inicio"><p>Quando você quer começar?</p>
+            <div class="chips"><label class="chip"><input type="radio" name="inicio" value="Agora"><span>Agora</span></label><label class="chip"><input type="radio" name="inicio" value="Em até 30 dias"><span>Em até 30 dias</span></label><label class="chip"><input type="radio" name="inicio" value="Em até 3 meses"><span>Em até 3 meses</span></label><label class="chip"><input type="radio" name="inicio" value="Só estou pesquisando"><span>Só estou pesquisando</span></label></div></div>
+        </fieldset>
+
+        <input class="trap" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="note" id="w-note" role="status"></p>
+        <div class="w-nav">
+          <button class="btn ghost" type="button" id="w-back" hidden>Voltar</button>
+          <button class="btn" type="button" id="w-next">Continuar</button>
+          <button class="btn" type="submit" id="w-send" hidden>Enviar respostas</button>
+        </div>
+      </form>
+
+      <div class="w-done" id="w-ok" hidden>
+        <h3>Recebi suas respostas, <em>obrigada.</em></h3>
+        <p>Vou te chamar no WhatsApp em até 24h para marcar o diagnóstico.</p>
+      </div>
+      <div class="w-done" id="w-base" hidden>
+        <h3>Recebi suas respostas, <em>obrigada.</em></h3>
+        <p>Pelo seu momento, o melhor começo é deixar a base pronta. Os três materiais abaixo foram feitos para isso, e já estão liberados para você.</p>
+        <div class="w-links">
+          <a href="checklist.html">Checklist antes de anunciar</a>
+          <a href="roteiro.html">Roteiro de primeira resposta</a>
+          <a href="prompts.html">4 prompts para a rotina da clínica</a>
+        </div>
       </div>
     </div>
   </section>
@@ -205,6 +287,7 @@
 </div>
 
 <script src="app.js"></script>
+<script src="diag.js"></script>
 <script>
 {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

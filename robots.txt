@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://criativaphb0-del.github.io/criativa-bio/sitemap.xml
+Sitemap: https://criativaphb0-del.github.io/materiais/sitemap.xml

@@ -1,4 +1,4 @@
-/* Cadastro da página da bio Criativa Mídia.
+/* Cadastro da página da bio Criativa Mídia e Tráfego.
    SCRIPT_URL: cole aqui o endereço do App da Web do Apps Script (termina em /exec). */
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzd3t05DBbPvATYKRdAVs6MGFyHstu3Rl_kg4qhyIvLW_WONRq8z40-NiJ0UtqfznQT/exec';
 

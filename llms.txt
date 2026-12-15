@@ -1,0 +1,22 @@
+# Criativa Mídia e Tráfego
+
+> Marketing para clínicas e profissionais de estética e harmonização facial. A Criativa Mídia e Tráfego monta o caminho que torna previsível a agenda dessas clínicas: do que a paciente encontra no Instagram e no Google até a primeira resposta no WhatsApp. Fica em Parnaíba (PI) e atende o Meio-Norte: Piauí, Maranhão e Ceará.
+
+Esta página é o link da bio do Instagram @criativaads_. Ela reúne materiais práticos (um novo por semana) e o pedido de diagnóstico gratuito. Fundadora: Jecika Oliveira.
+
+## Páginas
+
+- [Página inicial](https://criativaphb0-del.github.io/materiais/): materiais, diagnóstico gratuito, aviso semanal e perguntas frequentes
+- [Página inicial em Markdown](https://criativaphb0-del.github.io/materiais/index.md): o mesmo conteúdo em texto simples
+- [Diagnóstico gratuito](https://criativaphb0-del.github.io/materiais/#diagnostico): formulário em 4 etapas para pedir o diagnóstico da clínica
+
+## Materiais
+
+- [Checklist antes de anunciar](https://criativaphb0-del.github.io/materiais/checklist): itens para marcar antes de investir em anúncio (perfil, Google, configuração do anúncio e atendimento no WhatsApp)
+- [Roteiro de primeira resposta](https://criativaphb0-del.github.io/materiais/roteiro): mensagens para responder quem pergunta o preço no WhatsApp e levar à avaliação
+- [4 prompts para a rotina da clínica](https://criativaphb0-del.github.io/materiais/prompts): prompts para ChatGPT, Claude ou Gemini que tiram da semana tarefas repetidas
+
+## Optional
+
+- [Mapa do site](https://criativaphb0-del.github.io/materiais/sitemap.xml)
+- [Instagram @criativaads_](https://www.instagram.com/criativaads_/)

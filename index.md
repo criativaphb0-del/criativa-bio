@@ -9,6 +9,7 @@ Eu monto o caminho que torna previsível a agenda de clínicas e profissionais d
 - [Checklist antes de anunciar](https://criativaphb0-del.github.io/materiais/checklist): marque cada item antes de colocar dinheiro em anúncio. O item sem marca é por onde a verba vaza.
 - [Roteiro de primeira resposta](https://criativaphb0-del.github.io/materiais/roteiro): para quem pergunta "quanto custa?". A conversa mostra o valor do seu trabalho antes do preço e termina na avaliação.
 - [4 prompts para a rotina da clínica](https://criativaphb0-del.github.io/materiais/prompts): tiram da sua semana o que você faz repetido no WhatsApp, na recepção e no atendimento. Funcionam no ChatGPT, no Claude ou no Gemini.
+- [Respostas prontas sobre preço](https://criativaphb0-del.github.io/materiais/respostas-preco): para quando a paciente acha caro, pede desconto ou compara.
 
 Os materiais abrem depois de um cadastro com nome e WhatsApp. Pelo Instagram, também dá para comentar a palavra indicada no post do material.
 

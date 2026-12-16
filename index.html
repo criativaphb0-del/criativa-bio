@@ -131,6 +131,13 @@
           "url": "https://criativaphb0-del.github.io/materiais/prompts",
           "name": "4 prompts para a rotina da clínica",
           "description": "Prompts para ChatGPT, Claude ou Gemini que tiram da semana tarefas repetidas no WhatsApp, na recepção e no atendimento."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://criativaphb0-del.github.io/materiais/respostas-preco",
+          "name": "Respostas prontas sobre preço",
+          "description": "Mensagens prontas para quando a paciente acha caro, pede desconto, compara com outra clínica ou some depois do preço, para clínicas de estética e harmonização facial."
         }
       ]
     },
@@ -183,7 +190,7 @@
 }
 </script>
 
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <div class="wrap">
@@ -211,14 +218,14 @@
     <div class="stage" aria-label="Material da semana">
       <article class="card">
         <div class="card-top">
-          <h2><a href="checklist.html" style="text-decoration:none">Checklist antes de anunciar</a></h2>
+          <h2><a href="respostas-preco.html" style="text-decoration:none">Respostas prontas sobre preço</a></h2>
           <span class="kicker">Material da semana</span>
         </div>
         <ul class="checks" id="checks">
-          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>A bio diz o que você faz, para quem e em qual cidade.</li>
-          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>O link da bio leva direto para o WhatsApp.</li>
-          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>O anúncio tem objetivo de conversa, não de curtida.</li>
-          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>Alguém responde o WhatsApp em até 15 minutos.</li>
+          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>“Achei caro”: pergunte com o que ela está comparando.</li>
+          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>“Vi mais barato”: mostre o que está incluído.</li>
+          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>“Vou pensar”: descubra o que ficou em dúvida.</li>
+          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>Sumiu depois do preço: retome em 2 dias.</li>
         </ul>
       </article>
     </div>
@@ -236,6 +243,7 @@
           <button class="tab on" role="tab" aria-selected="true" data-i="0">Checklist<small>Antes de anunciar</small></button>
           <button class="tab" role="tab" aria-selected="false" data-i="1">Roteiro<small>Primeira resposta</small></button>
           <button class="tab" role="tab" aria-selected="false" data-i="2">Prompts<small>Rotina da clínica</small></button>
+          <button class="tab" role="tab" aria-selected="false" data-i="3">Preço<small>Respostas prontas</small></button>
         </div>
         <div class="info" id="info" role="tabpanel" aria-live="polite">
           <h3>Checklist antes de anunciar</h3>
@@ -329,11 +337,12 @@
       </div>
       <div class="w-done" id="w-base" hidden>
         <h3>Recebi suas respostas, <em>obrigada.</em></h3>
-        <p>Pelo seu momento, o melhor começo é deixar a base pronta. Os três materiais abaixo foram feitos para isso, e já estão liberados para você.</p>
+        <p>Pelo seu momento, o melhor começo é deixar a base pronta. Os materiais abaixo foram feitos para isso, e já estão liberados para você.</p>
         <div class="w-links">
           <a href="checklist.html">Checklist antes de anunciar</a>
           <a href="roteiro.html">Roteiro de primeira resposta</a>
           <a href="prompts.html">4 prompts para a rotina da clínica</a>
+          <a href="respostas-preco.html">Respostas prontas sobre preço</a>
         </div>
       </div>
     </div>
@@ -449,7 +458,11 @@
       v: `<div class="mock"><span class="kicker">Copie, troque os colchetes e cole</span><ul class="prompts">
         ${['Respostas rápidas para o WhatsApp','Boas-vindas a partir de um áudio','Três respostas para cada objeção','O que só você pode fazer']
           .map((x,i)=>`<li style="animation-delay:${.1+i*.12}s"><span>${i+1}</span>${x}</li>`).join('')}</ul>
-        <div class="type" id="type"></div></div>` }
+        <div class="type" id="type"></div></div>` },
+    { t: 'Respostas prontas sobre preço', d: 'Para quando ela acha caro, pede desconto ou compara. Você descobre a dúvida antes de mexer no preço.', w: 'CARO', b: 'Abrir as respostas', h: 'respostas-preco.html',
+      v: `<div class="mock"><span class="kicker">WhatsApp da clínica</span><div class="chat">
+        <div class="msg in" style="animation-delay:.1s">Achei caro.</div>
+        <div class="msg out" style="animation-delay:.9s">Entendo. Está comparando com outra opção?</div></div></div>` }
   ];
   const typed = 'Você vai me ajudar a montar as respostas rápidas do WhatsApp Business da minha clínica de [estética / harmonização facial] em [cidade].';
   const tabs = [...document.querySelectorAll('.tab')];

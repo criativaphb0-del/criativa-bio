@@ -30,7 +30,7 @@ test('homepage JSON-LD names the business and its main service', () => {
 });
 
 test('material pages keep title, summary and JSON-LD in raw HTML', () => {
-  for (const f of ['checklist.html', 'roteiro.html', 'prompts.html']) {
+  for (const f of ['checklist.html', 'roteiro.html', 'prompts.html', 'respostas-preco.html']) {
     const html = read(f);
     assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, f);
     assert.ok(text(html).length >= 500, f);

@@ -15,6 +15,8 @@ const MD_FOR = {
   '/roteiro.html': '/roteiro.md',
   '/prompts': '/prompts.md',
   '/prompts.html': '/prompts.md',
+  '/respostas-preco': '/respostas-preco.md',
+  '/respostas-preco.html': '/respostas-preco.md',
 };
 
 export function notFoundMarkdown(origin) {

@@ -16,6 +16,7 @@ Esta página é o link da bio do Instagram @criativaads_. Ela reúne materiais p
 - [Roteiro de primeira resposta](https://criativaphb0-del.github.io/materiais/roteiro): mensagens para responder quem pergunta o preço no WhatsApp e levar à avaliação
 - [4 prompts para a rotina da clínica](https://criativaphb0-del.github.io/materiais/prompts): prompts para ChatGPT, Claude ou Gemini que tiram da semana tarefas repetidas
 - [Respostas prontas sobre preço](https://criativaphb0-del.github.io/materiais/respostas-preco): respostas para objeções de preço no WhatsApp
+- [Do WhatsApp à consulta: onde o paciente se perde](https://criativaphb0-del.github.io/materiais/whatsapp-consulta): passo a passo com o ChatGPT para levar a conversa até a consulta
 
 ## Optional
 

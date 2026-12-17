@@ -138,6 +138,13 @@
           "url": "https://criativaphb0-del.github.io/materiais/respostas-preco",
           "name": "Respostas prontas sobre preço",
           "description": "Mensagens prontas para quando a paciente acha caro, pede desconto, compara com outra clínica ou some depois do preço, para clínicas de estética e harmonização facial."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://criativaphb0-del.github.io/materiais/whatsapp-consulta",
+          "name": "Do WhatsApp à consulta: onde o paciente se perde",
+          "description": "Passo a passo com um texto pronto para o ChatGPT ajudar a levar a conversa do WhatsApp até a consulta."
         }
       ]
     },
@@ -190,7 +197,7 @@
 }
 </script>
 
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <div class="wrap">
@@ -218,14 +225,14 @@
     <div class="stage" aria-label="Material da semana">
       <article class="card">
         <div class="card-top">
-          <h2><a href="respostas-preco.html" style="text-decoration:none">Respostas prontas sobre preço</a></h2>
+          <h2><a href="whatsapp-consulta.html" style="text-decoration:none">Do WhatsApp à consulta</a></h2>
           <span class="kicker">Material da semana</span>
         </div>
         <ul class="checks" id="checks">
-          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>“Achei caro”: pergunte com o que ela está comparando.</li>
-          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>“Vi mais barato”: mostre o que está incluído.</li>
-          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>“Vou pensar”: descubra o que ficou em dúvida.</li>
-          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>Sumiu depois do preço: retome em 2 dias.</li>
+          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>Ela chamou: responda e confirme o horário.</li>
+          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>Perguntou o preço: acolha e convide para a avaliação.</li>
+          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>Na consulta: apresente o plano e o valor com clareza.</li>
+          <li><span class="box"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span>Ficou de pensar: chame no dia combinado.</li>
         </ul>
       </article>
     </div>
@@ -244,6 +251,7 @@
           <button class="tab" role="tab" aria-selected="false" data-i="1">Roteiro<small>Primeira resposta</small></button>
           <button class="tab" role="tab" aria-selected="false" data-i="2">Prompts<small>Rotina da clínica</small></button>
           <button class="tab" role="tab" aria-selected="false" data-i="3">Preço<small>Respostas prontas</small></button>
+          <button class="tab" role="tab" aria-selected="false" data-i="4">Consulta<small>Com o ChatGPT</small></button>
         </div>
         <div class="info" id="info" role="tabpanel" aria-live="polite">
           <h3>Checklist antes de anunciar</h3>
@@ -343,6 +351,7 @@
           <a href="roteiro.html">Roteiro de primeira resposta</a>
           <a href="prompts.html">4 prompts para a rotina da clínica</a>
           <a href="respostas-preco.html">Respostas prontas sobre preço</a>
+          <a href="whatsapp-consulta.html">Do WhatsApp à consulta: onde o paciente se perde</a>
         </div>
       </div>
     </div>
@@ -462,7 +471,10 @@
     { t: 'Respostas prontas sobre preço', d: 'Para quando ela acha caro, pede desconto ou compara. Você descobre a dúvida antes de mexer no preço.', w: 'CARO', b: 'Abrir as respostas', h: 'respostas-preco.html',
       v: `<div class="mock"><span class="kicker">WhatsApp da clínica</span><div class="chat">
         <div class="msg in" style="animation-delay:.1s">Achei caro.</div>
-        <div class="msg out" style="animation-delay:.9s">Entendo. Está comparando com outra opção?</div></div></div>` }
+        <div class="msg out" style="animation-delay:.9s">Entendo. Está comparando com outra opção?</div></div></div>` },
+    { t: 'Do WhatsApp à consulta: onde o paciente se perde', d: 'Um texto pronto para o ChatGPT te ajudar a saber o que responder, do primeiro contato ao retorno.', w: 'CONSULTA', b: 'Abrir o guia', h: 'whatsapp-consulta.html',
+      v: `<div class="mock"><span class="kicker">Onde a paciente está agora?</span><ul class="prompts">
+        ${['Chamou no WhatsApp','Perguntou o preço','Vou atender a consulta','Achou caro ou pediu desconto','Ficou de pensar'].map((x,i)=>`<li style="animation-delay:${.1+i*.12}s"><span>${i+1}</span>${x}</li>`).join('')}</ul></div>` }
   ];
   const typed = 'Você vai me ajudar a montar as respostas rápidas do WhatsApp Business da minha clínica de [estética / harmonização facial] em [cidade].';
   const tabs = [...document.querySelectorAll('.tab')];

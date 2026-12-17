@@ -17,6 +17,8 @@ const MD_FOR = {
   '/prompts.html': '/prompts.md',
   '/respostas-preco': '/respostas-preco.md',
   '/respostas-preco.html': '/respostas-preco.md',
+  '/whatsapp-consulta': '/whatsapp-consulta.md',
+  '/whatsapp-consulta.html': '/whatsapp-consulta.md',
 };
 
 export function notFoundMarkdown(origin) {

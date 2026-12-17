@@ -56,3 +56,21 @@ function bindForm(form, material, onDone) {
     onDone(res, note);
   });
 }
+
+/* Copia o texto. Tenta o método antigo primeiro (funciona nos navegadores de dentro de apps)
+   e precisa rodar direto no toque; depois tenta a API nova. */
+async function copyText(text) {
+  const area = document.createElement('textarea');
+  area.value = text;
+  area.setAttribute('readonly', '');
+  area.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+  document.body.appendChild(area);
+  area.focus({ preventScroll: true });
+  area.select();
+  area.setSelectionRange(0, text.length);
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) {}
+  area.remove();
+  if (ok) return true;
+  try { await navigator.clipboard.writeText(text); return true; } catch (e) { return false; }
+}

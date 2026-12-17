@@ -137,7 +137,7 @@ O valor final depende do que for indicado na avaliação, porque cada pessoa pre
 </footer>
 
 </div>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 <script>
 {
   const page = document.getElementById('page');
@@ -159,8 +159,8 @@ O valor final depende do que for indicado na avaliação, porque cada pessoa pre
   // copiar
   document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
     const t = b.nextElementSibling.textContent;
-    try { await navigator.clipboard.writeText(t); b.textContent = 'Copiado'; }
-    catch (e) { b.textContent = 'Selecione e copie'; }
+    if (await copyText(t)) b.textContent = 'Copiado';
+    else { getSelection().selectAllChildren(b.nextElementSibling); b.textContent = 'Texto selecionado: copie'; }
     setTimeout(() => { b.textContent = 'Copiar'; }, 1800);
   }));
 

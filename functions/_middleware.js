@@ -13,10 +13,6 @@ const MD_FOR = {
   '/checklist.html': '/checklist.md',
   '/roteiro': '/roteiro.md',
   '/roteiro.html': '/roteiro.md',
-  '/prompts': '/prompts.md',
-  '/prompts.html': '/prompts.md',
-  '/respostas-preco': '/respostas-preco.md',
-  '/respostas-preco.html': '/respostas-preco.md',
   '/whatsapp-consulta': '/whatsapp-consulta.md',
   '/whatsapp-consulta.html': '/whatsapp-consulta.md',
 };

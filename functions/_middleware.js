@@ -9,10 +9,6 @@ const MD_FOR = {
   '/': '/index.md',
   '/index': '/index.md',
   '/index.html': '/index.md',
-  '/checklist': '/checklist.md',
-  '/checklist.html': '/checklist.md',
-  '/roteiro': '/roteiro.md',
-  '/roteiro.html': '/roteiro.md',
   '/whatsapp-consulta': '/whatsapp-consulta.md',
   '/whatsapp-consulta.html': '/whatsapp-consulta.md',
 };

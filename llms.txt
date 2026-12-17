@@ -12,8 +12,6 @@ Esta página é o link da bio do Instagram @criativaads_. Ela reúne materiais p
 
 ## Materiais
 
-- [Checklist antes de anunciar](https://criativaphb0-del.github.io/materiais/checklist): itens para marcar antes de investir em anúncio (perfil, Google, configuração do anúncio e atendimento no WhatsApp)
-- [Roteiro de primeira resposta](https://criativaphb0-del.github.io/materiais/roteiro): mensagens para responder quem pergunta o preço no WhatsApp e levar à avaliação
 - [Do WhatsApp à consulta: onde o paciente se perde](https://criativaphb0-del.github.io/materiais/whatsapp-consulta): passo a passo com o ChatGPT para levar a conversa até a consulta
 
 ## Optional

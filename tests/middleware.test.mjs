@@ -5,8 +5,8 @@ import { readFileSync } from 'node:fs';
 import { onRequest, wantsMarkdown } from '../functions/_middleware.js';
 
 const read = f => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
-const FILES = { '/index.md': read('index.md'), '/checklist.md': read('checklist.md') };
-const PAGES = { '/': '<!DOCTYPE html><h1>Início</h1>', '/checklist': '<!DOCTYPE html><h1>Checklist</h1>' };
+const FILES = { '/index.md': read('index.md'), '/whatsapp-consulta.md': read('whatsapp-consulta.md') };
+const PAGES = { '/': '<!DOCTYPE html><h1>Início</h1>', '/whatsapp-consulta': '<!DOCTYPE html><h1>Guia</h1>' };
 
 function ctx(path, accept) {
   const request = new Request(`https://exemplo.pages.dev${path}`, { headers: accept ? { Accept: accept } : {} });
@@ -53,9 +53,9 @@ test('homepage with Accept: text/html returns HTML with Vary: Accept', async () 
 });
 
 test('material page has a Markdown version', async () => {
-  const res = await onRequest(ctx('/checklist', 'text/markdown'));
+  const res = await onRequest(ctx('/whatsapp-consulta', 'text/markdown'));
   assert.equal(res.status, 200);
-  assert.match(await res.text(), /^# Checklist antes de anunciar/);
+  assert.match(await res.text(), /^# Do WhatsApp à consulta/);
 });
 
 test('missing page with Accept: text/markdown returns a Markdown 404', async () => {

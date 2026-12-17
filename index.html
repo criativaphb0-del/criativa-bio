@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Criativa Mídia e Tráfego | Marketing para clínicas e profissionais de estética e harmonização facial</title>
-<meta name="claude:search" content="Página de link da bio do Instagram com materiais gratuitos de marketing para clínicas e profissionais de estética e harmonização facial. A pessoa vê o material da semana, navega pelos materiais em abas e deixa nome e WhatsApp para receber o aviso semanal. Visual branco e preto, títulos serifados centralizados, painéis arredondados e botões pretos, no estilo de landing page de SaaS. Inclui perguntas frequentes.">
-<meta name="description" content="Materiais práticos para clínicas e profissionais de estética e harmonização facial: checklist antes de anunciar, roteiro de primeira resposta e guia do WhatsApp à consulta. Um material novo por semana, pela Criativa Mídia e Tráfego.">
+<meta name="claude:search" content="Página de link da bio do Instagram com materiais gratuitos de marketing para clínicas e profissionais de estética e harmonização facial. A pessoa vê o material da semana, vê o guia disponível e deixa nome e WhatsApp para receber o aviso semanal. Visual branco e preto, títulos serifados centralizados, painéis arredondados e botões pretos, no estilo de landing page de SaaS. Inclui perguntas frequentes.">
+<meta name="description" content="Materiais práticos para clínicas e profissionais de estética e harmonização facial: guia do WhatsApp à consulta. Um material novo por semana, pela Criativa Mídia e Tráfego.">
 <link rel="canonical" href="https://criativaphb0-del.github.io/materiais/">
 <meta property="og:url" content="https://criativaphb0-del.github.io/materiais/">
 <meta name="keywords" content="marketing para clínicas de estética, marketing para harmonização facial, agenda de clínica de estética, atendimento pelo WhatsApp, visibilidade no Google, Criativa Mídia e Tráfego, Parnaíba">
@@ -114,20 +114,6 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "url": "https://criativaphb0-del.github.io/materiais/checklist",
-          "name": "Checklist antes de anunciar",
-          "description": "Itens para marcar antes de colocar dinheiro em anúncio: perfil, Google, configuração do anúncio e atendimento depois do clique."
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "url": "https://criativaphb0-del.github.io/materiais/roteiro",
-          "name": "Roteiro de primeira resposta",
-          "description": "Mensagens para responder quem pergunta o preço no WhatsApp mostrando o valor do trabalho antes do número e levando à avaliação."
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "url": "https://criativaphb0-del.github.io/materiais/whatsapp-consulta",
           "name": "Do WhatsApp à consulta: onde o paciente se perde",
           "description": "Passo a passo com um texto pronto para o ChatGPT ajudar a levar a conversa do WhatsApp até a consulta."
@@ -227,21 +213,19 @@
   <section id="materiais" aria-labelledby="t-materiais">
     <div class="head rv">
       <h2 id="t-materiais">Um material novo <em>toda semana.</em></h2>
-      <p>Coisas para usar na clínica ainda hoje. Escolha um e comece.</p>
+      <p>Coisas para usar na clínica ainda hoje.</p>
     </div>
 
     <div class="bento rv" id="bento">
       <div class="panel">
-        <div class="tabs" role="tablist" aria-label="Materiais">
-          <button class="tab on" role="tab" aria-selected="true" data-i="0">Checklist<small>Antes de anunciar</small></button>
-          <button class="tab" role="tab" aria-selected="false" data-i="1">Roteiro<small>Primeira resposta</small></button>
-          <button class="tab" role="tab" aria-selected="false" data-i="2">Consulta<small>Com o ChatGPT</small></button>
+        <div class="tabs" role="tablist" aria-label="Materiais" style="display:none">
+          <button class="tab on" role="tab" aria-selected="true" data-i="0">Consulta<small>Com o ChatGPT</small></button>
         </div>
         <div class="info" id="info" role="tabpanel" aria-live="polite">
-          <h3>Checklist antes de anunciar</h3>
-          <p>Marque cada item antes de colocar dinheiro em anúncio. O item sem marca é por onde a verba vaza.</p>
-          <p class="kw">Prefere pelo Instagram? Comente <b>CHECKLIST</b> que te envio.</p>
-          <a class="btn" href="checklist.html">Abrir o checklist</a>
+          <h3>Do WhatsApp à consulta: onde o paciente se perde</h3>
+          <p>Um texto pronto para o ChatGPT te ajudar a saber o que responder, do primeiro contato ao retorno.</p>
+          <p class="kw">Prefere pelo Instagram? Comente <b>CONSULTA</b> que te envio.</p>
+          <a class="btn" href="whatsapp-consulta.html">Abrir o guia</a>
         </div>
       </div>
       <div class="panel view" id="view" aria-hidden="true"></div>
@@ -329,10 +313,8 @@
       </div>
       <div class="w-done" id="w-base" hidden>
         <h3>Recebi suas respostas, <em>obrigada.</em></h3>
-        <p>Pelo seu momento, o melhor começo é deixar a base pronta. Os materiais abaixo foram feitos para isso, e já estão liberados para você.</p>
+        <p>Pelo seu momento, o melhor começo é deixar a base pronta. O material abaixo foi feito para isso, e já está liberado para você.</p>
         <div class="w-links">
-          <a href="checklist.html">Checklist antes de anunciar</a>
-          <a href="roteiro.html">Roteiro de primeira resposta</a>
           <a href="whatsapp-consulta.html">Do WhatsApp à consulta: onde o paciente se perde</a>
         </div>
       </div>
@@ -434,17 +416,6 @@
 
   // materials tabs
   const data = [
-    { t: 'Checklist antes de anunciar', d: 'Marque cada item antes de colocar dinheiro em anúncio. O item sem marca é por onde a verba vaza.', w: 'CHECKLIST', b: 'Abrir o checklist', h: 'checklist.html',
-      v: `<div class="mock"><span class="kicker">Depois do clique</span><ul class="prompts">
-        ${['Sei quem responde o WhatsApp em cada horário, inclusive no sábado.','A primeira resposta pergunta o que a pessoa quer resolver.','Quem responde oferece dois horários para a avaliação.','Toda semana anoto conversas, avaliações marcadas e realizadas.']
-          .map((x,i)=>`<li style="animation-delay:${.1+i*.12}s"><span>${i+1}</span>${x}</li>`).join('')}</ul></div>` },
-    { t: 'Roteiro de primeira resposta', d: 'Para quem pergunta "quanto custa?". A conversa mostra o valor do seu trabalho antes do preço e termina na avaliação.', w: 'ROTEIRO', b: 'Abrir o roteiro', h: 'roteiro.html',
-      v: `<div class="mock"><span class="kicker">WhatsApp da clínica</span><div class="chat">
-        <div class="msg in" style="animation-delay:.1s">Oi! Quanto custa?</div>
-        <div class="msg out" style="animation-delay:.7s">Oi! Que bom que você chamou. Antes de falar de valores, me conta: o que mais te incomoda hoje?</div>
-        <div class="msg in" style="animation-delay:1.5s">As linhas na testa. Me incomodam faz tempo.</div>
-        <div class="msg out" style="animation-delay:2.2s">Entendi. Aqui tudo começa pela avaliação, para ver o caminho certo no seu caso. Tenho terça às 10h ou quinta às 15h. Qual fica melhor?</div></div>
-        <ol class="steps">${['Acolher','Perguntar','Dar contexto','Convidar'].map((x,i)=>`<li style="animation-delay:${2.8+i*.12}s">${x}</li>`).join('')}</ol></div>` },
     { t: 'Do WhatsApp à consulta: onde o paciente se perde', d: 'Um texto pronto para o ChatGPT te ajudar a saber o que responder, do primeiro contato ao retorno.', w: 'CONSULTA', b: 'Abrir o guia', h: 'whatsapp-consulta.html',
       v: `<div class="mock"><span class="kicker">Onde a paciente está agora?</span><ul class="prompts">
         ${['Chamou no WhatsApp','Perguntou o preço','Vou atender a consulta','Achou caro ou pediu desconto','Ficou de pensar'].map((x,i)=>`<li style="animation-delay:${.1+i*.12}s"><span>${i+1}</span>${x}</li>`).join('')}</ul></div>` }
@@ -473,7 +444,7 @@
       else { let c = 0; const go = () => { ty.textContent = typed.slice(0, ++c); if (c < typed.length) typeT = setTimeout(go, 28); }; typeT = setTimeout(go, 700); }
     }
   };
-  const auto = () => { clearInterval(timer); if (!reduce) timer = setInterval(() => show((cur + 1) % data.length), DUR); };
+  const auto = () => { clearInterval(timer); if (!reduce && data.length > 1) timer = setInterval(() => show((cur + 1) % data.length), DUR); };
   tabs.forEach((t, i) => t.addEventListener('click', () => { show(i); auto(); }));
   document.querySelector('.tabs').addEventListener('keydown', e => {
     if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;

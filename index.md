@@ -6,8 +6,6 @@ Eu monto o caminho que torna previsível a agenda de clínicas e profissionais d
 
 ## Materiais (um novo por semana)
 
-- [Checklist antes de anunciar](https://criativaphb0-del.github.io/materiais/checklist): marque cada item antes de colocar dinheiro em anúncio. O item sem marca é por onde a verba vaza.
-- [Roteiro de primeira resposta](https://criativaphb0-del.github.io/materiais/roteiro): para quem pergunta "quanto custa?". A conversa mostra o valor do seu trabalho antes do preço e termina na avaliação.
 - [Do WhatsApp à consulta: onde o paciente se perde](https://criativaphb0-del.github.io/materiais/whatsapp-consulta): um texto pronto para o ChatGPT ajudar do primeiro contato ao retorno.
 
 Os materiais abrem depois de um cadastro com nome e WhatsApp. Pelo Instagram, também dá para comentar a palavra indicada no post do material.
